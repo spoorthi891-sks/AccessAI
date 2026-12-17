@@ -1,3 +1,4 @@
+
 # AccessAI
 
 AccessAI is a full-stack accessibility evaluation platform for public websites. It combines React, FastAPI, SQLAlchemy, Playwright and axe-core.
@@ -34,3 +35,6 @@ Automated axe-core findings support review and do not replace manual testing.
 ## Security
 
 The scanner accepts only HTTP/HTTPS URLs, resolves DNS before navigation, rejects private/reserved addresses and limits crawling to five same-origin pages.
+
+# AccessAI
+
